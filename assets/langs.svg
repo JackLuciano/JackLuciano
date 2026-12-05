@@ -12,19 +12,19 @@
     <line x1="22" y1="46" x2="358" y2="46" stroke="#ffffff" stroke-opacity=".08"/>
     <rect x="22" y="66" width="336" height="10" rx="5" fill="#ffffff" fill-opacity=".06"/>
     <g clip-path="url(#barclip)"><rect x="22.0" y="66" width="0" height="10" fill="#ffb454">
-      <animate attributeName="width" from="0" to="83.7"
+      <animate attributeName="width" from="0" to="83.6"
                begin="0.20s" dur=".7s" fill="freeze"/>
-    </rect><rect x="105.7" y="66" width="0" height="10" fill="#ff9a4d">
+    </rect><rect x="105.6" y="66" width="0" height="10" fill="#ff9a4d">
       <animate attributeName="width" from="0" to="67.9"
                begin="0.30s" dur=".7s" fill="freeze"/>
-    </rect><rect x="173.6" y="66" width="0" height="10" fill="#ff7a5c">
+    </rect><rect x="173.5" y="66" width="0" height="10" fill="#ff7a5c">
       <animate attributeName="width" from="0" to="51.3"
                begin="0.40s" dur=".7s" fill="freeze"/>
     </rect><rect x="224.9" y="66" width="0" height="10" fill="#e5533d">
       <animate attributeName="width" from="0" to="33.6"
                begin="0.50s" dur=".7s" fill="freeze"/>
     </rect><rect x="258.5" y="66" width="0" height="10" fill="#c98b5e">
-      <animate attributeName="width" from="0" to="26.1"
+      <animate attributeName="width" from="0" to="26.2"
                begin="0.60s" dur=".7s" fill="freeze"/>
     </rect><rect x="284.7" y="66" width="0" height="10" fill="#a9c46c">
       <animate attributeName="width" from="0" to="24.6"
