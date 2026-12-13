@@ -21,9 +21,9 @@
       <animate attributeName="width" from="0" to="51.2"
                begin="0.40s" dur=".7s" fill="freeze"/>
     </rect><rect x="221.9" y="66" width="0" height="10" fill="#e5533d">
-      <animate attributeName="width" from="0" to="31.9"
+      <animate attributeName="width" from="0" to="31.8"
                begin="0.50s" dur=".7s" fill="freeze"/>
-    </rect><rect x="253.8" y="66" width="0" height="10" fill="#c98b5e">
+    </rect><rect x="253.7" y="66" width="0" height="10" fill="#c98b5e">
       <animate attributeName="width" from="0" to="25.3"
                begin="0.60s" dur=".7s" fill="freeze"/>
     </rect><rect x="279.1" y="66" width="0" height="10" fill="#a9c46c">
