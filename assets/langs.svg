@@ -23,8 +23,8 @@
     </rect><rect x="221.5" y="66" width="0" height="10" fill="#e5533d">
       <animate attributeName="width" from="0" to="31.8"
                begin="0.50s" dur=".7s" fill="freeze"/>
-    </rect><rect x="253.3" y="66" width="0" height="10" fill="#c98b5e">
-      <animate attributeName="width" from="0" to="26.0"
+    </rect><rect x="253.2" y="66" width="0" height="10" fill="#c98b5e">
+      <animate attributeName="width" from="0" to="26.1"
                begin="0.60s" dur=".7s" fill="freeze"/>
     </rect><rect x="279.3" y="66" width="0" height="10" fill="#a9c46c">
       <animate attributeName="width" from="0" to="23.2"
@@ -56,13 +56,13 @@
       <animate attributeName="opacity" from="0" to="1" begin="0.67s" dur=".5s" fill="freeze"/>
       <circle cx="28" cy="192" r="4.5" fill="#e5533d"/>
       <text x="44" y="196" font-size="12" fill="#eef1f4">C</text>
-      <text x="358" y="196" font-size="12" text-anchor="end" fill="#9099a1">9.5%</text>
+      <text x="358" y="196" font-size="12" text-anchor="end" fill="#9099a1">9.4%</text>
     </g>
     <g opacity="0">
       <animate attributeName="opacity" from="0" to="1" begin="0.76s" dur=".5s" fill="freeze"/>
       <circle cx="28" cy="220" r="4.5" fill="#c98b5e"/>
       <text x="44" y="224" font-size="12" fill="#eef1f4">Rust</text>
-      <text x="358" y="224" font-size="12" text-anchor="end" fill="#9099a1">7.7%</text>
+      <text x="358" y="224" font-size="12" text-anchor="end" fill="#9099a1">7.8%</text>
     </g>
     <g opacity="0">
       <animate attributeName="opacity" from="0" to="1" begin="0.85s" dur=".5s" fill="freeze"/>
