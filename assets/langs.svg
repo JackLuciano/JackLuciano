@@ -12,25 +12,25 @@
     <line x1="22" y1="46" x2="358" y2="46" stroke="#ffffff" stroke-opacity=".08"/>
     <rect x="22" y="66" width="336" height="10" rx="5" fill="#ffffff" fill-opacity=".06"/>
     <g clip-path="url(#barclip)"><rect x="22.0" y="66" width="0" height="10" fill="#ffb454">
-      <animate attributeName="width" from="0" to="79.0"
+      <animate attributeName="width" from="0" to="78.9"
                begin="0.20s" dur=".7s" fill="freeze"/>
-    </rect><rect x="101.0" y="66" width="0" height="10" fill="#ff9a4d">
+    </rect><rect x="100.9" y="66" width="0" height="10" fill="#ff9a4d">
       <animate attributeName="width" from="0" to="69.3"
                begin="0.30s" dur=".7s" fill="freeze"/>
-    </rect><rect x="170.3" y="66" width="0" height="10" fill="#ff7a5c">
+    </rect><rect x="170.1" y="66" width="0" height="10" fill="#ff7a5c">
       <animate attributeName="width" from="0" to="51.2"
                begin="0.40s" dur=".7s" fill="freeze"/>
-    </rect><rect x="221.5" y="66" width="0" height="10" fill="#e5533d">
-      <animate attributeName="width" from="0" to="31.8"
+    </rect><rect x="221.3" y="66" width="0" height="10" fill="#e5533d">
+      <animate attributeName="width" from="0" to="31.7"
                begin="0.50s" dur=".7s" fill="freeze"/>
-    </rect><rect x="253.2" y="66" width="0" height="10" fill="#c98b5e">
-      <animate attributeName="width" from="0" to="26.1"
+    </rect><rect x="253.0" y="66" width="0" height="10" fill="#c98b5e">
+      <animate attributeName="width" from="0" to="26.3"
                begin="0.60s" dur=".7s" fill="freeze"/>
-    </rect><rect x="279.3" y="66" width="0" height="10" fill="#a9c46c">
+    </rect><rect x="279.4" y="66" width="0" height="10" fill="#a9c46c">
       <animate attributeName="width" from="0" to="23.2"
                begin="0.70s" dur=".7s" fill="freeze"/>
-    </rect><rect x="302.5" y="66" width="0" height="10" fill="#4a5057">
-      <animate attributeName="width" from="0" to="55.5"
+    </rect><rect x="302.6" y="66" width="0" height="10" fill="#4a5057">
+      <animate attributeName="width" from="0" to="55.4"
                begin="0.80s" dur=".7s" fill="freeze"/>
     </rect></g>
     
