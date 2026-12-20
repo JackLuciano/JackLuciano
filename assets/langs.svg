@@ -15,7 +15,7 @@
       <animate attributeName="width" from="0" to="78.9"
                begin="0.20s" dur=".7s" fill="freeze"/>
     </rect><rect x="100.9" y="66" width="0" height="10" fill="#ff9a4d">
-      <animate attributeName="width" from="0" to="69.3"
+      <animate attributeName="width" from="0" to="69.2"
                begin="0.30s" dur=".7s" fill="freeze"/>
     </rect><rect x="170.1" y="66" width="0" height="10" fill="#ff7a5c">
       <animate attributeName="width" from="0" to="51.2"
